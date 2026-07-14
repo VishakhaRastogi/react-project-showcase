@@ -1,0 +1,31 @@
+#card{
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid;
+    border-radius: 5px;
+}
+#card-header{
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 5px solid;
+}
+#project-techstack{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+#project-description{
+    margin: 5px 0 15px;
+    text-align: justify;
+}
+#project-link{
+    text-align: end;
+}
+
+#chip{
+    padding: 10px;
+    margin: 5px;
+    background-color: lightgray;
+    border-radius: 50px;
+    width: min-content;
+}
